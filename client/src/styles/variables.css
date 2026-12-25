@@ -1,0 +1,96 @@
+/* ==========================================================================
+   MCA LearnHub – Design System Tokens (Light & Dark Themes)
+   Palette inspired by academic publishing: deep slate navy, calm blue, teal.
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Layout */
+  --container-max: 1180px;
+  --nav-height: 64px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
+
+  /* Light Theme Colors (default) */
+  --bg-page: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #eef2f6;
+  --bg-code: #0f172a;
+  --text-code: #e2e8f0;
+
+  --text-primary: #0f2744;
+  --text-secondary: #43536b;
+  --text-muted: #66758c;
+
+  --border-subtle: #dde3ec;
+  --border-strong: #c5cfde;
+
+  --brand-primary: #1d5fa7;
+  --brand-primary-hover: #174d8a;
+  --brand-primary-soft: #e8f1fb;
+
+  --accent-teal: #0f766e;
+  --accent-teal-soft: #e6f5f3;
+
+  --status-success: #15803d;
+  --status-success-soft: #e9f7ee;
+  --status-warning: #b45309;
+  --status-warning-soft: #fef3e2;
+  --status-error: #b91c1c;
+  --status-error-soft: #fdecec;
+
+  --shadow-sm: 0 1px 2px rgba(15, 39, 68, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 39, 68, 0.07);
+}
+
+/* Dark Theme Overrides (clean slate-navy, high readability) */
+[data-theme='dark'] {
+  --bg-page: #0c1220;
+  --bg-surface: #131c2e;
+  --bg-surface-subtle: #1b273e;
+  --bg-code: #090e1a;
+  --text-code: #e2e8f0;
+
+  --text-primary: #edf2f9;
+  --text-secondary: #b7c4d9;
+  --text-muted: #8496b2;
+
+  --border-subtle: #24324d;
+  --border-strong: #324466;
+
+  --brand-primary: #5aa2f0;
+  --brand-primary-hover: #79b4f5;
+  --brand-primary-soft: rgba(90, 162, 240, 0.14);
+
+  --accent-teal: #2dd4bf;
+  --accent-teal-soft: rgba(45, 212, 191, 0.12);
+
+  --status-success: #4ade80;
+  --status-success-soft: rgba(74, 222, 128, 0.12);
+  --status-warning: #fbbf24;
+  --status-warning-soft: rgba(251, 191, 36, 0.12);
+  --status-error: #f87171;
+  --status-error-soft: rgba(248, 113, 113, 0.12);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.32);
+}

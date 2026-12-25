@@ -1,0 +1,242 @@
+/* ==========================================================================
+   MCA LearnHub – Phase 6: Practical Lab Workbench & IoT Simulator Styles
+   ========================================================================== */
+
+.lab-wb-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.lab-wb-progress-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.lab-workbench-grid {
+  display: grid;
+  grid-template-columns: 295px minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.lab-assign-sidebar {
+  padding: var(--space-4);
+  position: sticky;
+  top: calc(var(--topbar-height) + var(--space-4));
+  max-height: calc(100vh - var(--topbar-height) - 2rem);
+  overflow-y: auto;
+}
+
+.lab-assign-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.lab-assign-link {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  padding: 0.45rem 0.55rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.79rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.lab-assign-link:hover {
+  background-color: var(--bg-surface-subtle);
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.lab-assign-link.active {
+  background-color: var(--brand-primary-soft);
+  color: var(--brand-primary);
+  font-weight: 600;
+}
+
+.lab-assign-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.lab-assign-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.lab-main-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.lab-active-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.lab-active-title {
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  margin-bottom: var(--space-3);
+}
+
+.lab-official-stmt {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--bg-page);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: var(--space-3);
+}
+
+.lab-meta-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.4rem;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.lab-meta-box span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+/* Interactive IoT Simulator */
+.iot-sim-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  margin-bottom: var(--space-5);
+  box-shadow: var(--shadow-sm);
+}
+
+.iot-sim-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.iot-sim-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.iot-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.iot-control-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+}
+
+.iot-control-row label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.iot-control-row input[type='range'] {
+  width: 100%;
+  accent-color: var(--brand-primary);
+}
+
+.iot-outputs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.iot-lcd {
+  background-color: #1e3a2f;
+  color: #a7f3d0;
+  border: 2px solid #065f46;
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.95rem;
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+
+.iot-visual-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.servo-svg {
+  width: 150px;
+  height: auto;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.iot-alert-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.iot-alert-note {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--tone-amber);
+}
+
+@media (max-width: 1024px) {
+  .lab-workbench-grid,
+  .iot-sim-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-assign-sidebar {
+    position: static;
+    max-height: 300px;
+  }
+}

@@ -1,0 +1,175 @@
+/* ==========================================================================
+   MCA LearnHub – Phase 9: Notes, Bookmarks, Cheat Sheets & Clean PDF Print
+   ========================================================================== */
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.note-textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.notes-filter-select {
+  padding: 0.35rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+}
+
+.saved-notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.saved-note-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  background-color: var(--bg-page);
+}
+
+.saved-note-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.saved-note-body {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin-bottom: var(--space-2);
+}
+
+.bookmark-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.bookmark-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-page);
+}
+
+.bookmark-link {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.bookmark-link:hover {
+  color: var(--brand-primary);
+  text-decoration: none;
+}
+
+.cheat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.cheat-item-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.cheat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+}
+
+.cheat-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.cheat-expr {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--brand-primary);
+  word-break: break-word;
+}
+
+@media (max-width: 960px) {
+  .notes-grid,
+  .cheat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Ink-friendly PDF / Print layout */
+@media print {
+  .app-sidebar,
+  .app-topbar,
+  .site-footer,
+  .lesson-left-wrap,
+  .lesson-right-pane,
+  .lesson-mobile-bar,
+  .no-print {
+    display: none !important;
+  }
+
+  .app-main-column,
+  .app-shell.sidebar-collapsed .app-main-column {
+    margin-left: 0 !important;
+  }
+
+  .lesson-workspace,
+  .notes-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  body,
+  .panel,
+  .lesson-level-card,
+  .lesson-header {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+  }
+}
